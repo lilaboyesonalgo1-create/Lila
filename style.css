@@ -1,0 +1,93 @@
+body {
+    background-image: url("https://i.pinimg.com/originals/99/fd/30/99fd3033f88346b0d8b731a8550ef670.gif");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: cursive;
+}
+.logo-ice-cream {
+    width:50px;
+    height:50px;
+    object-fit: contain;
+    border: 6px solid white;
+   
+}
+.logo-title {
+    text-align: center;
+    color:#EBBEE7;
+    background-color:#BEEBEA;
+    padding-bottom: 15px;
+     border-bottom: 3px dashed pink;
+}
+.logo-title img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    vertical-align: middle;
+    border-radius: 100px;
+}
+
+.logo-title h1 {
+    display: inline-block;
+     vertical-align: middle;
+     
+}
+.animation {
+    width:100%;
+    background-color:#BEEBEA;
+}
+.sliding-bar {
+    background-color:#EBBEE7;
+    white-space: nowrap;
+    animation: scroll 10s linear infinite;
+     background-image: url("https://i.pinimg.com/736x/42/c2/cd/42c2cdd0a601d0f61287d261a735971d.jpg");
+   
+}
+.picture {
+    display: inline-block;
+}
+.picture img {
+    border: 5px solid white;
+    width: 350px;
+    height: 350px;
+    aspect-ratio:1;
+    object-fit: cover;
+    border-radius: 50% 50% 0 0;
+    margin: 20px;
+    
+}
+.sliding-bar {
+    white-space: nowrap;
+    width: max-content;
+    animation: scroll 35s linear infinite;
+}
+.picture {
+    display: inline-block;
+    
+   
+
+}
+ @keyframes scroll {
+    from {
+        transform: translateX(0);
+
+    }
+     to {
+        transform: translateX(-50%);
+        
+    }
+    
+ }
+ .image-icecream{
+ text-align: center; 
+ margin-top: 50px;
+   
+ }
+
+  .image-icecream img {
+    width: 32%;
+    height: 350px;
+   object-fit: cover; 
+   border: 3px solid white;
+   border-radius: 30px;
+  }
