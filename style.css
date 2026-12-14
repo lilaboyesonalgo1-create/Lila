@@ -41,12 +41,12 @@ body {
     white-space: nowrap;
     animation: scroll 10s linear infinite;
      background-image: url("https://i.pinimg.com/736x/42/c2/cd/42c2cdd0a601d0f61287d261a735971d.jpg");
-   
+   padding: 50px;
 }
 .picture {
     display: inline-block;
 }
-.picture img {
+.picture-card img {
     border: 5px solid white;
     width: 350px;
     height: 350px;
@@ -54,6 +54,7 @@ body {
     object-fit: cover;
     border-radius: 50% 50% 0 0;
     margin: 20px;
+    
     
 }
 .sliding-bar {
@@ -91,3 +92,53 @@ body {
    border: 3px solid white;
    border-radius: 30px;
   }
+
+  .Introduction {
+    background-image: url("https://i.pinimg.com/originals/06/20/08/0620083583bfebf52204f6cace1a1536.png");
+   text-align: center;
+   padding: 30px;
+   border: 4px dashed white;
+   margin-top: 30px;
+   margin-bottom: 30px;
+   border-radius: 30px;
+  }
+
+  .picture-card {
+    position: relative;
+    display: inline-block;
+
+    
+  }
+
+
+.country {
+    position: absolute;
+    left: 50%;
+    bottom: -22px;
+    margin: 0;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    padding: 8px 22px;
+    border-radius: 30px;
+    font-size: 30px;
+}
+.pink {
+    color: #FFCED8;
+    background-color: #FF6082;
+    border: 4px dashed #EBBEE7;
+}
+.mint {
+    color: #BBF1D2;
+    background-color: #65DCD5;
+   border: 4px dashed #C4FFE6;
+}
+.yellow {
+    color: #878200;
+    background-color: #FAEB95;
+    border: 4px dashed yellow;
+}
+.white {
+    color: grey;
+    background-color: white;
+    border: 4px dashed rgb(220, 220, 220);
+}
