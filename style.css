@@ -142,3 +142,11 @@ body {
     background-color: white;
     border: 4px dashed rgb(220, 220, 220);
 }
+
+table {
+   text-align: center
+}
+.menu {
+    text-align: center;
+    margin-left: 300px;
+}
